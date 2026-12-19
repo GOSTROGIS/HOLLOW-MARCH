@@ -510,6 +510,18 @@ export const puzzles=Object.freeze([
     rows:[{label:'Pots cooked by lean winter families',value:17},{label:'Pots cooked by the rest of the street',value:15},{label:'Pots sent up from the Underways kitchens',value:null}],
     total:{label:'Pots down the middle of the street',value:40},unit:'pots',
     clue:'Every pot at the feast came from one of three places.',answer:8},
+  {id:'carved-street',kind:'bells',title:'The Carved Street’s Chimneys',region:'Hearthmere Underways',
+    lore:'The girl carves the street from the pump down to the river. Tap the four carved chimneys in the order she placed them.',
+    bells:[{id:'cooper',label:'The cooper’s chimney',pitch:262},{id:'widow',label:'The widow’s chimney',pitch:294},{id:'baker',label:'The baker’s chimney',pitch:349},{id:'landlord',label:'Kessa’s chimney',pitch:392}],
+    clues:[{text:'Kessa lives last, nearest the river.',rule:['last','landlord']},
+      {text:'The baker is at the pump, so he comes first.',rule:['first','baker']},
+      {text:'The widow lives straight after the cooper.',rule:['next','cooper','widow']}],
+    order:['baker','cooper','widow','landlord']},
+  {id:'cider-barrels',kind:'ledger',title:'The Daughter’s Cider Book',region:'Dunmire',
+    lore:'The orchard keeper’s daughter counts her autumn barrels. Each went to the harbour merchant, to the mire villages, or stayed in her own cellar.',
+    rows:[{label:'Barrels sold to the harbour merchant',value:22},{label:'Barrels given to the mire villages',value:9},{label:'Barrels kept in her cellar',value:null}],
+    total:{label:'Barrels pressed this autumn',value:36},unit:'barrels',
+    clue:'Every barrel she pressed went one of three ways.',answer:5},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
