@@ -469,6 +469,18 @@ export const puzzles=Object.freeze([
       {text:'The reed landing is where the river reaches the mire.',rule:['last','reed']},
       {text:'The ferry sluice opens straight after the mill.',rule:['next','mill','ferry']}],
     order:['mill','ferry','flax','reed']},
+  {id:'three-tolls',kind:'bells',title:'The Widows’ Field Bells',region:'Graven March',
+    lore:'The field bell rings for the dead of the war in a fixed order every evening. Ring the four tolls in the order the widows agreed.',
+    bells:[{id:'north',label:'The northern army',pitch:220},{id:'south',label:'The southern army',pitch:262},{id:'carters',label:'The carters and cooks',pitch:330},{id:'unknown',label:'The unknown dead',pitch:392}],
+    clues:[{text:'The carters ring last, after both armies, as they asked.',rule:['last','carters']},
+      {text:'The unknown dead ring first, because nobody claims them.',rule:['first','unknown']},
+      {text:'The southern army rings straight after the northern.',rule:['next','north','south']}],
+    order:['unknown','north','south','carters']},
+  {id:'drying-racks',kind:'ledger',title:'Gwena Moss’s Drying Racks',region:'Hollow Abbey',
+    lore:'Gwena Moss counts the winter’s dried feverfew by the bundle. Every bundle goes to the tea stalls, to the milestones, or stays in the Abbey courtyard for the fevered who reach the gate.',
+    rows:[{label:'Bundles sent to the tea stalls',value:90},{label:'Bundles tied at the milestones',value:72},{label:'Bundles kept in the courtyard',value:null}],
+    total:{label:'Bundles dried this autumn',value:200},unit:'bundles',
+    clue:'Every bundle Gwena dried went one of three ways.',answer:38},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;

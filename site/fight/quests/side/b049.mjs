@@ -1,0 +1,111 @@
+// Side quests, batch forty-nine: fourth pass, Cairnmarket, the Sluice
+// Chapel and Hollow Abbey. Each one follows a third-pass quest without
+// assuming its choice.
+
+export default [
+  {id:'side:a-wake-for-the-usher',title:'A Wake for the Usher',region:'Cairnmarket',
+    giver:'orlo_fenwick',requires:['side:the-stool-left-for-a-dog'],
+    lore:'However the dog’s wake was ushered, Cairnmarket’s Penny Mourners have decided Orlo Fenwick should know what his own wake will look like, while he is alive to enjoy it. They have hired the hall, and Orlo has to usher himself.',
+    before:[['Orlo Fenwick','A living wake. The guest of honour seats the mourners. I have never been to a wake where I had to sit down.']],
+    steps:[{do:'win',count:3,opponent:'wreath_sifter'},{do:'win',count:2,opponent:'satchel_jack'},{do:'choose'}],
+    choice:{prompt:'The hall is full. One stool by the door is wet with river water.',
+      options:[
+        {id:'seat-the-fox',label:'Orlo seats the drowned fox first, before himself',
+          after:[['Orlo Fenwick','A paw mark on the first stool, then my own seat, then everyone else. They told stories about me all night. Some of them were even true.']]},
+        {id:'sit-on-it',label:'Orlo sits on the wet stool himself',
+          after:[['Orlo Fenwick','I sat in the river water and felt a fox lean on my leg. The mourners say I looked like a man at his own wake for the first time. Content.']]}]},
+    after:[['Orlo Fenwick','I usher everyone who grieves. Tonight I let them usher me.']],
+    reward:{marks:480,title:'Usher at His Own Wake'}},
+
+  {id:'side:the-orchard-on-dry-land',title:'The Orchard on Dry Land',region:'Sluice Chapel',
+    giver:'hobb_yarroway',requires:['side:the-drowned-orchard-bears'],
+    lore:'However the drowned orchard’s fruit was shared, the lock town now has its old village’s apples. The last woman born in the flooded village has asked Hobb Yarroway to dive one more time, for the village’s bell, so she can hear it once before she dies.',
+    before:[['Hobb Yarroway','Nineteen barges saved and nine dives for cuttings. One more for a bell. The bell is heavy and the lock bottom is soft. I will need a crew.']],
+    steps:[{do:'win',count:3,opponent:'bilge_glutton'},{do:'timed',seconds:60,opponent:'hull_rasp'},{do:'choose'}],
+    choice:{prompt:'The bell is wedged in the drowned bell tower. It can be rung where it is, or raised.',
+      options:[
+        {id:'ring-it-under',label:'Ring it once under the water, where it hangs',
+          after:[['Hobb Yarroway','I swung the clapper with my bill. The sound came up through the lock like a heartbeat. She sat on the lock steps and wept. She said it sounded exactly right.']]},
+        {id:'raise-it',label:'Raise it and hang it in the new orchard',
+          after:[['Hobb Yarroway','Six barges and every rope in town. It hangs in the orchard on the dry bank now. She rang it herself the first time. Twenty barges saved, now. I count the bell.']]}]},
+    after:[['Hobb Yarroway','I greet every barge with a number. I greet the bell with one too.']],
+    reward:{marks:510,title:'Diver of the Drowned Bell'}},
+
+  {id:'side:the-lock-town-chorus',title:'The Lock Town Chorus',region:'Sluice Chapel',
+    giver:'len_hodges',requires:['side:the-door-that-sings-flat'],
+    lore:'Every door in the lock town sings in tune with the lock bell now. Len Hodges has noticed that when the evening wind comes up the canal, the doors open and close in waves, and the whole street plays a tune nobody wrote.',
+    before:[['Len Hodges','I forget to oil a door so it can sing. I forgot to oil all of them, and now they sing together. The town wants to know if I can teach them a tune on purpose.']],
+    steps:[{do:'win',count:3,opponent:'rope_rat_kinglet'},{do:'win',count:2,opponent:'foghorn_wailer'},{do:'choose'}],
+    choice:{prompt:'The choir usher Kiva Meade offers to write the tune.',
+      options:[
+        {id:'kivas-tune',label:'Tune every door to Kiva’s melody',
+          after:[['Len Hodges','A month of hinges and a melody on paper. When the wind came, the street played it all the way through. The old singers stood on the steps and sang the words.']]},
+        {id:'wind-tune',label:'Leave the tune to the wind, and write down what it plays',
+          after:[['Len Hodges','Kiva writes down every evening’s tune. No two are alike. The choir sings last night’s wind tune each morning. They say it is the town’s own song.']]}]},
+    after:[['Len Hodges','Ragged whiskers, greasy hands, and a street that sings. I could not want more.']],
+    reward:{marks:470,title:'Oiler of the Singing Street'}},
+
+  {id:'side:the-river-asks-for-a-singer',title:'The River Asks for a Singer',region:'Sluice Chapel',
+    giver:'kiva_meade',requires:['side:a-year-for-the-river'],
+    lore:'However the river’s years were repaid, the water at the lock has begun to sing back at dusk, a low note under the choir. The river, the lock town says, wants a singer of its own.',
+    before:[['Kiva Meade','I seat the old singers by the door. The river has no seat. It sings from under the steps. I think it wants to be in the choir.']],
+    steps:[{do:'win',count:3,opponent:'reedjaw_skulker'},{do:'win',count:2,opponent:'puddle_face'},{do:'choose'}],
+    choice:{prompt:'An old bargeman with a voice like a sunken bell offers to sing the river’s part.',
+      options:[
+        {id:'bargeman-sings',label:'Give the bargeman a seat on the lowest step, as the river’s voice',
+          after:[['Kiva Meade','He sings with his feet in the water. The river’s note rises to meet his. The choir sounds whole. The barges slow down to listen.']]},
+        {id:'river-sings-alone',label:'Leave the lowest step empty for the river to fill',
+          after:[['Kiva Meade','An empty step and a low note under every hymn. The singers leave room for it. Some evenings it sings louder than all of us.']]}]},
+    after:[['Kiva Meade','Nothing the river gives is a gift. This, I think, it gives freely.']],
+    reward:{marks:480,title:'Usher of the River’s Seat'}},
+
+  {id:'side:the-first-sick-traveller',title:'The First Sick Traveller',region:'Hollow Abbey',
+    giver:'gatewarden_nhal',requires:['side:the-gate-and-the-garden'],
+    lore:'However the new seal was worded, a traveller has come to the Abbey gate at dusk with a fever no herbalist can name, and the brothers are afraid to let it in. Nhal Without Shadow must read the seal exactly, with a fevered stranger at the bars.',
+    before:[['Nhal Without Shadow','The seal is kind, or it is strict. Either way it does not mention a fever that frightens the brothers. A wording that permits mercy takes longer to find. He does not have long.']],
+    steps:[{do:'win',count:3,opponent:'vigil_stag'},{do:'win',count:2,opponent:'suture_scorpion'},{do:'choose'}],
+    choice:{prompt:'Gwena Moss has feverfew. The garden has a shed outside the wall.',
+      options:[
+        {id:'garden-shed',label:'Nhal lets him into the garden shed, inside the seal and outside the wall',
+          after:[['Nhal Without Shadow','The garden is named in the seal. The shed is in the garden. The wall is not crossed. Gwena brought feverfew at dawn. He lived. I read the seal very slowly that night.']]},
+        {id:'nhal-carries',label:'Nhal carries him in, and stands guard over him all night',
+          after:[['Nhal Without Shadow','I am the gate. If I carry him, the gate has opened for him. The brothers were afraid. They were less afraid of the fever with me standing over it. He lived.']]}]},
+    after:[['Nhal Without Shadow','There is always a wording. Sometimes the wording is a shed.']],
+    reward:{marks:520,title:'Gate That Carried the Fever'}},
+
+  {id:'side:the-feverfew-road-in-winter',title:'The Feverfew Road in Winter',region:'Hollow Abbey',
+    giver:'gwena_moss',requires:['side:feverfew-for-the-road'],
+    lore:'However the feverfew was planted along the road, winter has killed every bed down to the root, and the fevered still walk the road. Gwena Moss has dried feverfew enough for one courtyard, not a whole road.',
+    before:[['Gwena Moss','It flowers in summer. Fever does not care what season it is. My knees are older than the Abbey, and the drying racks are older than my knees.']],
+    steps:[{do:'win',count:3,opponent:'linen_moth'},{do:'win',count:2,opponent:'wick_fox'},{do:'puzzle',puzzle:'drying-racks'}],
+    after:[['Gwena Moss','Bundles of dried feverfew at every tea stall and milestone, wrapped in waxed linen against the snow. The aunts hand them out with the cold tea. The road stays yellow in winter now, in small paper parcels.']],
+    reward:{marks:480,title:'Herbalist of the Winter Road'}},
+
+  {id:'side:the-scriptorium-page',title:'The Scriptorium Page',region:'Hollow Abbey',
+    giver:'elo_veer',requires:['side:the-door-that-remembered-too-much'],
+    lore:'However the lost brother left his scriptorium, the page he was writing has turned up on Elo Veer’s desk. It is a map of every room the Abbey has ever had, including the ones that were bricked up, drawn by someone who spent a hundred years finding them.',
+    before:[['Elo Veer','I find routes out of rooms whose doors forget. He found every room. With this page, nobody would ever be lost in the Abbey again. Including the people the prior wants lost.']],
+    steps:[{do:'win',count:3,opponent:'folio_stalker'},{do:'win',count:2,opponent:'vellum_spinner'},{do:'choose'}],
+    choice:{prompt:'The page shows a bricked room where the Hush Order once kept children.',
+      options:[
+        {id:'open-the-room',label:'Take the page to the brothers and open the bricked room',
+          after:[['Elo Veer','The room was empty. Only names scratched on the walls, small, low down. The brothers read every one aloud. The Hush Order never came back to the Abbey.']]},
+        {id:'copy-the-page',label:'Copy the page and give one to every hospice cobbler',
+          after:[['Elo Veer','Cale Pinner cuts the whole map into heels now. Every fugitive leaves the Abbey with every room in their shoes. The prior has stopped bricking up doors. There is no point.']]}]},
+    after:[['Elo Veer','A door that remembers. A page that remembers. I remember too, now.']],
+    reward:{marks:510,title:'Finder of the Hundred-Year Page'}},
+
+  {id:'side:the-laundry-girls-wage',title:'The Laundry Girl’s Wage',region:'Hollow Abbey',
+    giver:'cale_pinner',requires:['side:the-map-in-a-child-shoe'],
+    lore:'However Cale Pinner learned the laundry road, the girl who found it has been found out. The laundry mistress has docked her pay for a month of boiled sweets she was never paid in, and threatened to send her to the Hush Order’s old school.',
+    before:[['Cale Pinner','She saved a dozen fugitives with a nail and a shoe. They want to punish her for the sweets. I am a cobbler. I do not know how to argue with a mistress.']],
+    steps:[{do:'win',count:3,opponent:'cloister_burrower'},{do:'win',count:2,opponent:'linen_moth'},{do:'choose'}],
+    choice:{prompt:'The hospice’s Saints of the Last Bed can take an apprentice.',
+      options:[
+        {id:'apprentice-her',label:'Cale takes her as his apprentice, at the hospice',
+          after:[['Cale Pinner','She cuts heels better than I do. She is paid in coin, not sweets. She buys the sweets herself and gives them to the fugitives at the door.']]},
+        {id:'shame-the-mistress',label:'Tell the whole ward what the girl did, at the laundry door',
+          after:[['Cale Pinner','Twelve fugitives came back to stand at the laundry door. The mistress paid the girl double and gave her the laundry keys. She is eleven. She runs the laundry now, more or less.']]}]},
+    after:[['Cale Pinner','I cut maps for the next one. She was the next one, and she cut a better map.']],
+    reward:{marks:490,title:'Cobbler of the Laundry Girl'}}
+];
