@@ -498,6 +498,18 @@ export const puzzles=Object.freeze([
       {text:'He ended on the toe, as if stepping on.',rule:['last','toe']},
       {text:'The ball came straight after the heel.',rule:['next','heel','ball']}],
     order:['heel','ball','arch','toe']},
+  {id:'three-towns',kind:'bells',title:'Dov Hearn’s Evening Bells',region:'White Meridian',
+    lore:'Each evening the three towns and Dov’s house at the meeting point ring their bells in an order they finally agreed. Ring the four in that order.',
+    bells:[{id:'east',label:'The east town bell',pitch:262},{id:'west',label:'The west town bell',pitch:294},{id:'south',label:'The south town bell',pitch:330},{id:'dov',label:'The meeting point bell',pitch:392}],
+    clues:[{text:'Dov’s bell answers last, after all three towns.',rule:['last','dov']},
+      {text:'The east town sees the sun go first, so it rings first.',rule:['first','east']},
+      {text:'The west town rings straight after the south.',rule:['next','south','west']}],
+    order:['east','south','west','dov']},
+  {id:'bean-pots',kind:'ledger',title:'The Bean Feast Pots',region:'Hearthmere',
+    lore:'Mira Croft counts the pots at the bean feast. Every pot was cooked by the lean winter families, by the rest of the street, or sent up from the Underways kitchens.',
+    rows:[{label:'Pots cooked by lean winter families',value:17},{label:'Pots cooked by the rest of the street',value:15},{label:'Pots sent up from the Underways kitchens',value:null}],
+    total:{label:'Pots down the middle of the street',value:40},unit:'pots',
+    clue:'Every pot at the feast came from one of three places.',answer:8},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
