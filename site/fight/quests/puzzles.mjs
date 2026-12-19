@@ -671,6 +671,18 @@ export const puzzles=Object.freeze([
     rows:[{label:'Stones for the outer walls',value:210},{label:'Stones for the dance floor',value:64},{label:'Stones for the hearth',value:null}],
     total:{label:'Stones carted from the gallery',value:300},unit:'stones',
     clue:'Every stone went into the walls, the floor or the hearth.',answer:26},
+  {id:'three-gnomons',kind:'bells',title:'Three Noons on One Stone',region:'White Meridian',
+    lore:'The apprentices’ dial has three gnomons. Tap the towns in the order their noon shadows fall true on the stone, starting in the east.',
+    bells:[{id:'west',label:'The west town gnomon',pitch:392},{id:'dov',label:'Dov’s crossroads mark',pitch:262},{id:'east',label:'The east town gnomon',pitch:294},{id:'south',label:'The south town gnomon',pitch:330}],
+    clues:[{text:'The east town’s noon always comes first.',rule:['first','east']},
+      {text:'Dov’s crossroads mark is read last, to check the other three.',rule:['last','dov']},
+      {text:'The west town’s noon falls straight after the south town’s.',rule:['next','south','west']}],
+    order:['east','south','west','dov']},
+  {id:'grain-jar-tally',kind:'ledger',title:'The Sealed Store',region:'Smothered Kiln',
+    lore:'Verret the Slim writes the ledger for the door of the grain store. Every old jar was filled, packed with ash, or set aside cracked.',
+    rows:[{label:'Jars filled with barley',value:46},{label:'Jars filled with rye',value:31},{label:'Jars set aside cracked',value:null}],
+    total:{label:'Jars found in the old store',value:84},unit:'jars',
+    clue:'Every jar found was filled with barley, filled with rye or set aside.',answer:7},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
