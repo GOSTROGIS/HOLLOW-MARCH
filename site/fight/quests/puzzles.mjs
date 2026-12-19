@@ -438,6 +438,18 @@ export const puzzles=Object.freeze([
     rows:[{label:'Cups drawn for the dusk queue',value:140},{label:'Cups sent to the Watch kitchen',value:36},{label:'Cups poured for the diggers',value:null}],
     total:{label:'Cups the well gives each day',value:188},unit:'cups',
     clue:'Every cup the well gives goes one of three ways.',answer:12},
+  {id:'treasury-coins',kind:'ledger',title:'Taro Glen’s Coin Count',region:'Pale Measure',
+    lore:'Taro Glen’s mouse sniffed every gold piece in the Synod’s Kindleday chest. Each coin was honest gold, plated lead, or too worn for the mouse to tell.',
+    rows:[{label:'Coins of honest gold',value:212},{label:'Coins too worn to tell',value:9},{label:'Coins of plated lead',value:null}],
+    total:{label:'Coins in the Kindleday chest',value:260},unit:'coins',
+    clue:'Every coin in the chest was one of three kinds.',answer:39},
+  {id:'first-stones',kind:'bells',title:'Verret the Slim’s Street of Stones',region:'Smothered Kiln',
+    lore:'The keepers lay their first stones at the Pit mouth in the order the houses stood along the old high street. Strike each keeper’s stone in that order.',
+    bells:[{id:'baker',label:'The baker’s stone',pitch:262},{id:'smith',label:'The smith’s stone',pitch:294},{id:'chandler',label:'The chandler’s stone',pitch:349},{id:'kilnman',label:'The kilnman’s stone',pitch:392}],
+    clues:[{text:'The kilnman’s house stood last, nearest the kiln.',rule:['last','kilnman']},
+      {text:'The chandler lived straight after the baker, for the warm wall.',rule:['next','baker','chandler']},
+      {text:'The smith’s house stood first, at the top of the street.',rule:['first','smith']}],
+    order:['smith','baker','chandler','kilnman']},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
