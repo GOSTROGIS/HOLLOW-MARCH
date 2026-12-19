@@ -522,6 +522,23 @@ export const puzzles=Object.freeze([
     rows:[{label:'Barrels sold to the harbour merchant',value:22},{label:'Barrels given to the mire villages',value:9},{label:'Barrels kept in her cellar',value:null}],
     total:{label:'Barrels pressed this autumn',value:36},unit:'barrels',
     clue:'Every barrel she pressed went one of three ways.',answer:5},
+  {id:'resting-house',kind:'ledger',title:'The Aunts’ Building Purse',region:'The Graven Road',
+    lore:'The aunts pooled their wages for the riders’ resting house. Each milestone put in its share before first frost.',
+    rows:[{label:'Marks from the sixth milestone aunts',value:42},{label:'Marks from the seventh milestone aunts',value:35},{label:'Marks from the eighth milestone aunts',value:28},{label:'Marks from the ninth milestone aunts',value:null}],
+    total:{label:'Marks in the building purse',value:150},unit:'marks',
+    clue:'Every mark in the purse came from one of the four milestones.',answer:45},
+  {id:'farmers-furrows',kind:'ledger',title:'The Grumbler’s Furrows',region:'Graven March',
+    lore:'The village sowed the dead farmer’s field in his own pattern. His old ledger lists every furrow he ever ploughed there.',
+    rows:[{label:'Furrows sown with barley',value:31},{label:'Furrows sown with oats',value:18},{label:'Furrows left for the grave path',value:null}],
+    total:{label:'Furrows in the farmer’s field',value:52},unit:'furrows',
+    clue:'Every furrow in his ledger was sown or kept for the path.',answer:3},
+  {id:'three-armies-bell',kind:'bells',title:'The Kitchen Bell’s Metals',region:'Graven March',
+    lore:'The founder melts each family’s metal in turn. Tap the metals in the order they went into the pot.',
+    bells:[{id:'buckle',label:'A soldier’s buckle',pitch:262},{id:'ladle',label:'A cook’s ladle',pitch:330},{id:'thimble',label:'A camp follower’s thimble',pitch:392},{id:'rim',label:'A drummer’s rim',pitch:440}],
+    clues:[{text:'The thimble went in last, so it would sit at the bell’s lip.',rule:['last','thimble']},
+      {text:'The drummer’s rim went in first, to set the beat.',rule:['first','rim']},
+      {text:'The ladle followed straight after the buckle.',rule:['next','buckle','ladle']}],
+    order:['rim','buckle','ladle','thimble']},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
