@@ -176,7 +176,7 @@ if(mode==='test'){
     exits[id]=new URL(href).pathname+new URL(href).search;
   }
   assert.match(exits.gate,/\/fight\/hub\/\?at=Hearthmere&fighter=bell-warden$/);
-  assert.match(exits.dungeon,/\/fight\/dungeon\/\?region=Hearthmere\+Underways&tier=1&seed=\d+(?:&descent=\d+)?&from=courtyard$/);
+  assert.match(exits.dungeon,/\/fight\/dungeon\/\?tier=1&seed=\d+&descent=1&from=courtyard$/);
   await page.evaluate(()=>courtyard.paused=false);
   const ring=await page.evaluate(async()=>{
     courtyard.actions.duel();
