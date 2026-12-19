@@ -683,6 +683,18 @@ export const puzzles=Object.freeze([
     rows:[{label:'Jars filled with barley',value:46},{label:'Jars filled with rye',value:31},{label:'Jars set aside cracked',value:null}],
     total:{label:'Jars found in the old store',value:84},unit:'jars',
     clue:'Every jar found was filled with barley, filled with rye or set aside.',answer:7},
+  {id:'ash-rye-proving',kind:'bells',title:'The Grandson’s First Loaf',region:'Hearthmere',
+    lore:'Fenn Kiver chalks the four steps of the ash rye on the oven wall. Tap them in the order the grandson must work them.',
+    bells:[{id:'knead',label:'Knead the heavy dough',pitch:330},{id:'bake',label:'Bake in the falling heat',pitch:392},{id:'starter',label:'Wake the old starter',pitch:262},{id:'soak',label:'Soak the ash overnight',pitch:294}],
+    clues:[{text:'Nothing happens until the old starter is woken.',rule:['first','starter']},
+      {text:'The loaf goes into the oven last of all.',rule:['last','bake']},
+      {text:'The dough is kneaded straight after the ash has soaked.',rule:['next','soak','knead']}],
+    order:['starter','soak','knead','bake']},
+  {id:'heron-stacks',kind:'ledger',title:'The Heron Count',region:'Hearthmere',
+    lore:'Leda Pike counts the herons over Heron Street at dusk for the council. Every bird was on a new stack, an old chimney, or the bell tower.',
+    rows:[{label:'Herons on the new nesting stacks',value:null},{label:'Herons still on capped chimneys',value:2},{label:'Herons on the bell tower',value:4}],
+    total:{label:'Herons counted over the street',value:24},unit:'herons',
+    clue:'Every heron counted was on a new stack, an old chimney or the bell tower.',answer:18},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
