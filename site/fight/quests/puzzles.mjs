@@ -481,6 +481,23 @@ export const puzzles=Object.freeze([
     rows:[{label:'Bundles sent to the tea stalls',value:90},{label:'Bundles tied at the milestones',value:72},{label:'Bundles kept in the courtyard',value:null}],
     total:{label:'Bundles dried this autumn',value:200},unit:'bundles',
     clue:'Every bundle Gwena dried went one of three ways.',answer:38},
+  {id:'two-springs',kind:'ledger',title:'Coryn Flint’s Fork Count',region:'Salt Waste',
+    lore:'Coryn Flint counts the travellers at the cairn where the cup path forks. Each one went to the east spring, to the old spring, or turned back to the road.',
+    rows:[{label:'Travellers who took the east spring',value:64},{label:'Travellers who took the old spring',value:51},{label:'Travellers who turned back to the road',value:null}],
+    total:{label:'Travellers at the cairn this moon',value:122},unit:'travellers',
+    clue:'Every traveller who reached the cairn went one of three ways.',answer:7},
+  {id:'vent-pots',kind:'ledger',title:'Bram Kettle’s Vent Pots',region:'Cinderward',
+    lore:'Bram Kettle counts the bowls his nine vent kitchens serve each night. Every bowl went to the furnace crews, to the slag haulers, or to the sorters.',
+    rows:[{label:'Bowls for the furnace crews',value:180},{label:'Bowls for the slag haulers',value:96},{label:'Bowls for the sorters',value:null}],
+    total:{label:'Bowls served in a night',value:333},unit:'bowls',
+    clue:'Every bowl the vent kitchens served went to one of three shifts.',answer:57},
+  {id:'slow-rhythm',kind:'bells',title:'The Wagoner’s Slow Rhythm',region:'Mirror-Salt Waste',
+    lore:'The Black Signal dances the wagoner’s rest on four salt plates, struck with bare heels. Strike them in the order he tapped at the last well.',
+    bells:[{id:'heel',label:'The heel plate',pitch:196},{id:'arch',label:'The arch plate',pitch:247},{id:'ball',label:'The ball plate',pitch:294},{id:'toe',label:'The toe plate',pitch:330}],
+    clues:[{text:'He began where a tired walker lands, on the heel.',rule:['first','heel']},
+      {text:'He ended on the toe, as if stepping on.',rule:['last','toe']},
+      {text:'The ball came straight after the heel.',rule:['next','heel','ball']}],
+    order:['heel','ball','arch','toe']},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
