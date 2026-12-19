@@ -745,6 +745,18 @@ export const puzzles=Object.freeze([
     rows:[{label:'Jars used on the fever',value:null},{label:'Jars kept in the salt towns',value:14},{label:'Jars broken on the road',value:3}],
     total:{label:'Jars sent from the Abbey',value:60},unit:'jars',
     clue:'Every jar sent was used, kept or broken.',answer:43},
+  {id:'winter-channel-buoys',kind:'bells',title:'Marks for the Winter Channel',region:'Gloamharbor',
+    lore:'Iris Jut lays the new buoys by the dead pilot’s old soundings. Tap the marks in the order they must go down.',
+    bells:[{id:'reef',label:'The black mark off the reef',pitch:330},{id:'bar',label:'The red mark on the sandbar',pitch:262},{id:'pilot',label:'The pilot’s mark, outermost',pitch:392},{id:'turn',label:'The white mark at the turn',pitch:294}],
+    clues:[{text:'The outermost mark, with the pilot’s name, goes down first.',rule:['first','pilot']},
+      {text:'The mark on the sandbar goes down last, at slack water.',rule:['last','bar']},
+      {text:'The reef mark goes down straight after the white mark at the turn.',rule:['next','turn','reef']}],
+    order:['pilot','turn','reef','bar']},
+  {id:'drought-cup-ration',kind:'ledger',title:'The Line on the Well House Wall',region:'Salt Waste',
+    lore:'Coryn Flint shares the west spring between the caravans until the rain. Every cup drawn goes to the east caravan, the west caravan, or the animals.',
+    rows:[{label:'Cups for the east caravan',value:96},{label:'Cups for the west caravan',value:null},{label:'Cups for the animals',value:120}],
+    total:{label:'Cups the spring gives in a day',value:300},unit:'cups',
+    clue:'Every cup the spring gives goes to one caravan or to the animals.',answer:84},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
