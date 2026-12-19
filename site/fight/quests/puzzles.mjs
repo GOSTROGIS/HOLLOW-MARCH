@@ -733,6 +733,18 @@ export const puzzles=Object.freeze([
       {text:'Old Tarn was the last she sat beside.',rule:['last','tarn']},
       {text:'She went straight from Cobb to Wen the widow shepherd.',rule:['next','cobb','wen']}],
     order:['boy','cobb','wen','tarn']},
+  {id:'bell-hanging-steps',kind:'bells',title:'Hanging the Raised Bell',region:'Sluice Chapel',
+    lore:'Hobb Yarroway rehangs the drowned bell the way the old village did. Tap the four steps in the order they must be done.',
+    bells:[{id:'trough',label:'Set the water trough under it',pitch:262},{id:'ring',label:'Ring it once into the water',pitch:392},{id:'rope',label:'Soak the hanging rope in lock water',pitch:294},{id:'lift',label:'Lift it onto the beam',pitch:330}],
+    clues:[{text:'Nothing is lifted on a dry rope. The rope is soaked before anything else.',rule:['first','rope']},
+      {text:'It is rung only when everything else is done.',rule:['last','ring']},
+      {text:'The trough goes under it straight after it is lifted.',rule:['next','lift','trough']}],
+    order:['rope','lift','trough','ring']},
+  {id:'fever-road-jars-count',kind:'ledger',title:'The Jars That Came Back',region:'Hollow Abbey',
+    lore:'Gwena Moss counts the feverfew the Abbey sent to the salt towns. Every jar sent was used on the fever, kept in the towns, or broken on the road.',
+    rows:[{label:'Jars used on the fever',value:null},{label:'Jars kept in the salt towns',value:14},{label:'Jars broken on the road',value:3}],
+    total:{label:'Jars sent from the Abbey',value:60},unit:'jars',
+    clue:'Every jar sent was used, kept or broken.',answer:43},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;

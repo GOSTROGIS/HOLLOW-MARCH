@@ -1181,6 +1181,7 @@ flowchart LR
   n550["A Wake for the Usher"]
   n551["The Usher Retires"]
   n552["Orlo’s Own Wake"]
+  n553["The New Usher’s First Wake"]
   n398 --> n540
   n455 --> n540
   n541 --> n542
@@ -1194,53 +1195,56 @@ flowchart LR
   n549 --> n550
   n550 --> n551
   n551 --> n552
+  n552 --> n553
 ```
 
 ### Sluice Chapel
 
 ```mermaid
 flowchart LR
-  n553(["The Twentieth Barge"])
-  n558(["The Drowning Font"])
-  n562(["The River That Remembers Backward"])
-  n554["Rent by the Inch"]
-  n555["The Part for the Lowest Gate"]
-  n556["The Eighth Cough"]
-  n557["The First Boundary Stone"]
-  n559["The Tally Under the Tongue"]
-  n560["The Second Note"]
-  n561["Every Door Sings"]
-  n563["The Gates Turned Round"]
-  n564["Fresh Cuts in the Rain"]
-  n565["The Singers Grown Young"]
-  n566["The Old Bank of the River"]
-  n567["A Door for Every Voice"]
-  n568["Years Handed Back"]
-  n569["The Drowned Orchard Bears"]
-  n570["The Door That Sings Flat"]
-  n571["A Year for the River"]
-  n572["The Orchard on Dry Land"]
-  n573["The Lock Town Chorus"]
-  n574["The River Asks for a Singer"]
-  n575["The Village Bell Rings"]
-  n576["The Street Tune Is Written"]
-  n577["The River Singer Chosen"]
-  n578["The Bell Raised"]
-  n579["The Doors Are Repainted"]
-  n580["The River Singer Falls Silent"]
-  n553 --> n554
+  n554(["The Twentieth Barge"])
+  n559(["The Drowning Font"])
+  n563(["The River That Remembers Backward"])
+  n555["Rent by the Inch"]
+  n556["The Part for the Lowest Gate"]
+  n557["The Eighth Cough"]
+  n558["The First Boundary Stone"]
+  n560["The Tally Under the Tongue"]
+  n561["The Second Note"]
+  n562["Every Door Sings"]
+  n564["The Gates Turned Round"]
+  n565["Fresh Cuts in the Rain"]
+  n566["The Singers Grown Young"]
+  n567["The Old Bank of the River"]
+  n568["A Door for Every Voice"]
+  n569["Years Handed Back"]
+  n570["The Drowned Orchard Bears"]
+  n571["The Door That Sings Flat"]
+  n572["A Year for the River"]
+  n573["The Orchard on Dry Land"]
+  n574["The Lock Town Chorus"]
+  n575["The River Asks for a Singer"]
+  n576["The Village Bell Rings"]
+  n577["The Street Tune Is Written"]
+  n578["The River Singer Chosen"]
+  n579["The Bell Raised"]
+  n580["The Doors Are Repainted"]
+  n581["The River Singer Falls Silent"]
+  n582["The Bell Above Water"]
+  n583["The Singing Doors Dry"]
+  n584["The River Hears the Man"]
   n554 --> n555
   n555 --> n556
   n556 --> n557
-  n558 --> n559
+  n557 --> n558
   n559 --> n560
   n560 --> n561
-  n562 --> n563
+  n561 --> n562
   n563 --> n564
   n564 --> n565
-  n557 --> n566
-  n561 --> n567
-  n565 --> n568
+  n565 --> n566
+  n558 --> n567
+  n562 --> n568
   n566 --> n569
   n567 --> n570
   n568 --> n571
@@ -1253,6 +1257,10 @@ flowchart LR
   n575 --> n578
   n576 --> n579
   n577 --> n580
+  n578 --> n581
+  n579 --> n582
+  n580 --> n583
+  n581 --> n584
 ```
 
 ### Hollow Abbey
@@ -1262,132 +1270,132 @@ flowchart LR
   n100(["A Sun Small Enough"])
   n285(["The Bell That Forgot You"])
   n219(["Maintenance Window for a Miracle"])
-  n584(["The Flayed Choir"])
-  n589(["The Answer Beat"])
-  n592(["The Last Bed"])
-  n600(["The Unfinished Clause"])
-  n606(["The Second Fever Returns"])
-  n610(["The Close Grave"])
+  n588(["The Flayed Choir"])
+  n593(["The Answer Beat"])
+  n596(["The Last Bed"])
+  n604(["The Unfinished Clause"])
+  n610(["The Second Fever Returns"])
+  n614(["The Close Grave"])
   n111(["The Saint Cast Two Shadows"])
-  n581["The Heresy of a Gentle Horizon"]
-  n582["A Bell Is Paid in Silence"]
-  n583["An Echo Arrived First"]
-  n585["Letters Dried Unread"]
-  n586["Tapers from the Ends"]
-  n587["The Name Under the Bench"]
-  n588["Feverfew and the Latch"]
-  n590["Paths of Night Birds"]
-  n591["The Corridor That Forgot"]
-  n593["The Warm Brick"]
-  n594["Yesterday’s Patient"]
-  n595["The Loose Headboard"]
-  n596["The Bed Beneath"]
-  n597["Two Bricks, Charged One"]
-  n598["The Missing Notices"]
-  n599["Maps in the Heels"]
-  n601["A Laugh in the Drops"]
-  n602["A Channel Past the Seal"]
-  n603["The Tongue Returned"]
-  n604["An Echo That Informs"]
-  n605["The Rain Inside the Armour"]
-  n607["Between Both Sleepers"]
-  n608["Eleven Warm Pillowcases"]
-  n609["The Ward Booked Twice"]
-  n611["The Eighth Stone Blank"]
-  n612["Shoes Facing One Grave"]
-  n613["The Last Knot Tied"]
-  n614["Bells in Her Bones"]
-  n615["The Saint Who Performs Miracles"]
-  n616["A Worker Who Can Stop It"]
-  n617["A Stitch to Find the Tear"]
-  n618["The Pipe That Confessed"]
-  n619["The Verse in Her Throat"]
-  n620["Twice for Every Pull"]
-  n621["Every Slate One Note"]
-  n622["Tablets Gone Soft"]
-  n623["A Basin with No Handle"]
-  n624["The Child in the Empty Ward"]
-  n625["One Harmless Promise"]
-  n626["A Name the Ledger Took"]
-  n627["A Spindle of Old Thread"]
-  n628["One Beat for Sleep"]
-  n629["A Handspan for the Living"]
-  n630["Spokes Like Knocking"]
-  n631["Fans on a Windless Day"]
-  n632["A Bed of Feverfew"]
-  n633["A Door That Remembers"]
-  n634["A Pair of Heels That Matched"]
-  n635["The Gate and the Garden"]
-  n636["Feverfew for the Road"]
-  n637["The Door That Remembered Too Much"]
-  n638["The Map in a Child’s Shoe"]
-  n639["The First Sick Traveller"]
-  n640["The Feverfew Road in Winter"]
-  n641["The Scriptorium Page"]
-  n642["The Laundry Girl’s Wage"]
-  n643["The Traveller Recovers"]
-  n644["The Feverfew Seed Bank"]
-  n645["The Bricked Room Opened"]
-  n646["The Laundry Girl Writes"]
-  n647["The Mapmaker’s Road Home"]
-  n648["The Feverfew Crosses the Salt"]
-  n649["The Sisters’ Names"]
-  n650["The Laundry Book"]
-  n100 --> n581
-  n285 --> n582
-  n219 --> n582
-  n285 --> n583
-  n582 --> n583
-  n584 --> n585
-  n585 --> n586
+  n585["The Heresy of a Gentle Horizon"]
+  n586["A Bell Is Paid in Silence"]
+  n587["An Echo Arrived First"]
+  n589["Letters Dried Unread"]
+  n590["Tapers from the Ends"]
+  n591["The Name Under the Bench"]
+  n592["Feverfew and the Latch"]
+  n594["Paths of Night Birds"]
+  n595["The Corridor That Forgot"]
+  n597["The Warm Brick"]
+  n598["Yesterday’s Patient"]
+  n599["The Loose Headboard"]
+  n600["The Bed Beneath"]
+  n601["Two Bricks, Charged One"]
+  n602["The Missing Notices"]
+  n603["Maps in the Heels"]
+  n605["A Laugh in the Drops"]
+  n606["A Channel Past the Seal"]
+  n607["The Tongue Returned"]
+  n608["An Echo That Informs"]
+  n609["The Rain Inside the Armour"]
+  n611["Between Both Sleepers"]
+  n612["Eleven Warm Pillowcases"]
+  n613["The Ward Booked Twice"]
+  n615["The Eighth Stone Blank"]
+  n616["Shoes Facing One Grave"]
+  n617["The Last Knot Tied"]
+  n618["Bells in Her Bones"]
+  n619["The Saint Who Performs Miracles"]
+  n620["A Worker Who Can Stop It"]
+  n621["A Stitch to Find the Tear"]
+  n622["The Pipe That Confessed"]
+  n623["The Verse in Her Throat"]
+  n624["Twice for Every Pull"]
+  n625["Every Slate One Note"]
+  n626["Tablets Gone Soft"]
+  n627["A Basin with No Handle"]
+  n628["The Child in the Empty Ward"]
+  n629["One Harmless Promise"]
+  n630["A Name the Ledger Took"]
+  n631["A Spindle of Old Thread"]
+  n632["One Beat for Sleep"]
+  n633["A Handspan for the Living"]
+  n634["Spokes Like Knocking"]
+  n635["Fans on a Windless Day"]
+  n636["A Bed of Feverfew"]
+  n637["A Door That Remembers"]
+  n638["A Pair of Heels That Matched"]
+  n639["The Gate and the Garden"]
+  n640["Feverfew for the Road"]
+  n641["The Door That Remembered Too Much"]
+  n642["The Map in a Child’s Shoe"]
+  n643["The First Sick Traveller"]
+  n644["The Feverfew Road in Winter"]
+  n645["The Scriptorium Page"]
+  n646["The Laundry Girl’s Wage"]
+  n647["The Traveller Recovers"]
+  n648["The Feverfew Seed Bank"]
+  n649["The Bricked Room Opened"]
+  n650["The Laundry Girl Writes"]
+  n651["The Mapmaker’s Road Home"]
+  n652["The Feverfew Crosses the Salt"]
+  n653["The Sisters’ Names"]
+  n654["The Laundry Book"]
+  n655["The Edge of the Map"]
+  n656["The Fever Road Jars"]
+  n657["The Sisters Sign"]
+  n658["The Laundry Book Read"]
+  n100 --> n585
+  n285 --> n586
+  n219 --> n586
+  n285 --> n587
   n586 --> n587
-  n587 --> n588
+  n588 --> n589
   n589 --> n590
   n590 --> n591
-  n592 --> n593
+  n591 --> n592
   n593 --> n594
   n594 --> n595
-  n595 --> n596
   n596 --> n597
   n597 --> n598
   n598 --> n599
+  n599 --> n600
   n600 --> n601
   n601 --> n602
   n602 --> n603
-  n603 --> n604
   n604 --> n605
+  n605 --> n606
   n606 --> n607
   n607 --> n608
   n608 --> n609
   n610 --> n611
   n611 --> n612
   n612 --> n613
-  n111 --> n614
   n614 --> n615
   n615 --> n616
-  n584 --> n617
-  n617 --> n618
+  n616 --> n617
+  n111 --> n618
   n618 --> n619
-  n589 --> n620
-  n620 --> n621
-  n592 --> n622
+  n619 --> n620
+  n588 --> n621
+  n621 --> n622
   n622 --> n623
-  n623 --> n624
-  n600 --> n625
-  n625 --> n626
-  n584 --> n627
-  n589 --> n628
-  n610 --> n629
-  n610 --> n630
-  n592 --> n631
-  n588 --> n632
-  n591 --> n633
-  n599 --> n634
-  n605 --> n635
-  n632 --> n636
-  n633 --> n637
-  n634 --> n638
-  n635 --> n639
+  n593 --> n624
+  n624 --> n625
+  n596 --> n626
+  n626 --> n627
+  n627 --> n628
+  n604 --> n629
+  n629 --> n630
+  n588 --> n631
+  n593 --> n632
+  n614 --> n633
+  n614 --> n634
+  n596 --> n635
+  n592 --> n636
+  n595 --> n637
+  n603 --> n638
+  n609 --> n639
   n636 --> n640
   n637 --> n641
   n638 --> n642
@@ -1399,94 +1407,94 @@ flowchart LR
   n644 --> n648
   n645 --> n649
   n646 --> n650
+  n647 --> n651
+  n648 --> n652
+  n649 --> n653
+  n650 --> n654
+  n651 --> n655
+  n652 --> n656
+  n653 --> n657
+  n654 --> n658
 ```
 
 ### Gloamharbor
 
 ```mermaid
 flowchart LR
-  n651(["Thirteen Throats"])
+  n659(["Thirteen Throats"])
   n285(["The Bell That Forgot You"])
-  n653(["The Black Reef"])
-  n659(["Purple Sails"])
-  n665(["The Figurehead"])
+  n661(["The Black Reef"])
+  n667(["Purple Sails"])
+  n673(["The Figurehead"])
   n396["The Hunger That Asked to Be Taxed"]
-  n652["The Harbor Rang Below the Tide"]
-  n654["The Temperature of a Wreck"]
-  n655["Rung Through the Flood"]
-  n656["Salt for the Departed"]
-  n657["One Pearl Too Many"]
-  n658["Every Seventh Tide"]
-  n660["Seven Women Turned"]
-  n661["The Wife Without a Token"]
-  n662["A Third Ship Under One Name"]
-  n663["Pleas in the Margin"]
-  n664["The Bride with Another Face"]
-  n666["The Locker That Writes"]
-  n667["The Last Faded Stripe"]
-  n668["Forty and One"]
-  n669["Pockets in the Curtains"]
-  n670["Rubbings Before the Paint"]
-  n671["A Tune for Every Quay"]
-  n672["The Split Below the Name"]
-  n673["Cold Stones at the Wall"]
-  n674["Mint in the Anchor Socket"]
-  n675["The First Child Across"]
-  n676["A Strand from Every Cable"]
-  n677["A Bench in the Bow"]
-  n678["A Face for the Sister"]
-  n679["Moorings on the Reef"]
-  n680["The Last Strand Saved"]
-  n681["The Tender Agnes Springs a Plank"]
-  n682["Two Faces on the Quay"]
-  n683["What the Moorings Held"]
-  n684["A Cable of a Hundred Strands"]
-  n685["Bessie’s Last Tide"]
-  n686["The Face in the Portrait"]
-  n687["The Pilots’ Last Sounding"]
-  n688["The Swing Breaks"]
-  n689["Bessie on the Quay"]
-  n690["The Portrait Unveiled"]
-  n691["The Short Channel Buoyed"]
-  n692["The New Gantry"]
-  n693["Bessie’s Last Correction"]
-  n694["The Portrait Weathers"]
-  n695["The Channel Named"]
-  n696["The Swing Champion"]
-  n651 --> n396
-  n285 --> n652
-  n653 --> n654
-  n654 --> n655
-  n655 --> n656
-  n656 --> n657
-  n657 --> n658
-  n659 --> n660
-  n660 --> n661
+  n660["The Harbor Rang Below the Tide"]
+  n662["The Temperature of a Wreck"]
+  n663["Rung Through the Flood"]
+  n664["Salt for the Departed"]
+  n665["One Pearl Too Many"]
+  n666["Every Seventh Tide"]
+  n668["Seven Women Turned"]
+  n669["The Wife Without a Token"]
+  n670["A Third Ship Under One Name"]
+  n671["Pleas in the Margin"]
+  n672["The Bride with Another Face"]
+  n674["The Locker That Writes"]
+  n675["The Last Faded Stripe"]
+  n676["Forty and One"]
+  n677["Pockets in the Curtains"]
+  n678["Rubbings Before the Paint"]
+  n679["A Tune for Every Quay"]
+  n680["The Split Below the Name"]
+  n681["Cold Stones at the Wall"]
+  n682["Mint in the Anchor Socket"]
+  n683["The First Child Across"]
+  n684["A Strand from Every Cable"]
+  n685["A Bench in the Bow"]
+  n686["A Face for the Sister"]
+  n687["Moorings on the Reef"]
+  n688["The Last Strand Saved"]
+  n689["The Tender Agnes Springs a Plank"]
+  n690["Two Faces on the Quay"]
+  n691["What the Moorings Held"]
+  n692["A Cable of a Hundred Strands"]
+  n693["Bessie’s Last Tide"]
+  n694["The Face in the Portrait"]
+  n695["The Pilots’ Last Sounding"]
+  n696["The Swing Breaks"]
+  n697["Bessie on the Quay"]
+  n698["The Portrait Unveiled"]
+  n699["The Short Channel Buoyed"]
+  n700["The New Gantry"]
+  n701["Bessie’s Last Correction"]
+  n702["The Portrait Weathers"]
+  n703["The Channel Named"]
+  n704["The Swing Champion"]
+  n659 --> n396
+  n285 --> n660
   n661 --> n662
   n662 --> n663
   n663 --> n664
+  n664 --> n665
   n665 --> n666
-  n666 --> n667
   n667 --> n668
   n668 --> n669
   n669 --> n670
-  n651 --> n671
+  n670 --> n671
   n671 --> n672
-  n672 --> n673
   n673 --> n674
   n674 --> n675
   n675 --> n676
-  n658 --> n677
-  n664 --> n678
-  n670 --> n679
-  n676 --> n680
-  n677 --> n681
-  n678 --> n682
-  n679 --> n683
-  n680 --> n684
-  n681 --> n685
-  n682 --> n686
-  n683 --> n687
+  n676 --> n677
+  n677 --> n678
+  n659 --> n679
+  n679 --> n680
+  n680 --> n681
+  n681 --> n682
+  n682 --> n683
+  n683 --> n684
+  n666 --> n685
+  n672 --> n686
+  n678 --> n687
   n684 --> n688
   n685 --> n689
   n686 --> n690
@@ -1496,188 +1504,196 @@ flowchart LR
   n690 --> n694
   n691 --> n695
   n692 --> n696
+  n693 --> n697
+  n694 --> n698
+  n695 --> n699
+  n696 --> n700
+  n697 --> n701
+  n698 --> n702
+  n699 --> n703
+  n700 --> n704
 ```
 
 ### Salt Waste
 
 ```mermaid
 flowchart LR
-  n697(["The Blind Serai"])
-  n704(["The Bitter Road"])
-  n698["The Gourd Line"]
-  n699["North an Octave Low"]
-  n700["The Eighth Horizon"]
-  n701["Clear Glass, Honest"]
-  n702["Freight for Empty Boots"]
-  n703["Both Halves of a Vow"]
-  n705["The Drum After Dark"]
-  n706["The Wreck Moved Again"]
-  n707["Cups on the Hidden Path"]
-  n708["A Scale with No Tooth"]
-  n709["A Pair for the Muleteers"]
-  n710["A Voice the Salt Kept"]
-  n711["Every Cup Accounted For"]
-  n712["The Glass That Saved a Caravan"]
-  n713["The Voice That Was Orren’s"]
-  n714["The Spring Moves"]
-  n715["The Lens Box Goes South"]
-  n716["A Voice for the Salt House"]
-  n717["The Old Spring Returns"]
-  n718["The Southern Glassmaker"]
-  n719["Orren’s Own Word"]
-  n720["The Spring Between Two"]
-  n721["The Southern Glass Returns"]
-  n722["Orren and the Old Carrier"]
-  n723["The Spring Calendar Breaks"]
-  n697 --> n698
-  n698 --> n699
-  n699 --> n700
-  n700 --> n701
-  n697 --> n702
-  n702 --> n703
-  n704 --> n705
+  n705(["The Blind Serai"])
+  n712(["The Bitter Road"])
+  n706["The Gourd Line"]
+  n707["North an Octave Low"]
+  n708["The Eighth Horizon"]
+  n709["Clear Glass, Honest"]
+  n710["Freight for Empty Boots"]
+  n711["Both Halves of a Vow"]
+  n713["The Drum After Dark"]
+  n714["The Wreck Moved Again"]
+  n715["Cups on the Hidden Path"]
+  n716["A Scale with No Tooth"]
+  n717["A Pair for the Muleteers"]
+  n718["A Voice the Salt Kept"]
+  n719["Every Cup Accounted For"]
+  n720["The Glass That Saved a Caravan"]
+  n721["The Voice That Was Orren’s"]
+  n722["The Spring Moves"]
+  n723["The Lens Box Goes South"]
+  n724["A Voice for the Salt House"]
+  n725["The Old Spring Returns"]
+  n726["The Southern Glassmaker"]
+  n727["Orren’s Own Word"]
+  n728["The Spring Between Two"]
+  n729["The Southern Glass Returns"]
+  n730["Orren and the Old Carrier"]
+  n731["The Spring Calendar Breaks"]
   n705 --> n706
   n706 --> n707
-  n704 --> n708
-  n701 --> n709
-  n703 --> n710
-  n707 --> n711
-  n709 --> n712
-  n710 --> n713
-  n711 --> n714
-  n712 --> n715
-  n713 --> n716
-  n714 --> n717
-  n715 --> n718
-  n716 --> n719
+  n707 --> n708
+  n708 --> n709
+  n705 --> n710
+  n710 --> n711
+  n712 --> n713
+  n713 --> n714
+  n714 --> n715
+  n712 --> n716
+  n709 --> n717
+  n711 --> n718
+  n715 --> n719
   n717 --> n720
   n718 --> n721
   n719 --> n722
   n720 --> n723
+  n721 --> n724
+  n722 --> n725
+  n723 --> n726
+  n724 --> n727
+  n725 --> n728
+  n726 --> n729
+  n727 --> n730
+  n728 --> n731
 ```
 
 ### Salt Waste Frontier
 
 ```mermaid
 flowchart LR
-  n724(["White Wells"])
-  n732(["Destination Erased"])
-  n736(["Destination Without Land"])
-  n725["The First Draw"]
-  n726["The Mark That Rose"]
-  n727["The Cup That Pours Back"]
-  n728["A Hair a Market Day"]
-  n729["The Cart That Rides Low"]
-  n730["Figs in Wet Moss"]
-  n731["Six Figs in the Cistern"]
-  n733["The Well With No Bottom"]
-  n734["A Name for a New Star"]
-  n735["The Mirage Drawn Once"]
-  n737["A Week on One Cord"]
-  n738["A Notch for Every Journey"]
-  n739["Shade for One Cup"]
-  n740["Grafts from the Storm"]
-  n741["The Well That Followed"]
-  n742["The First Fig"]
-  n743["A Book of Years It Was Not"]
-  n744["A Well in the Market"]
-  n745["A Fig for Every Family"]
-  n746["The Mirage Came Back"]
-  n747["The Thread Pulls Tight"]
-  n748["The Figs’ First Winter"]
-  n749["The Mirage of the Mirage"]
-  n750["The Old Woman Spring Speaks"]
-  n751["The Fig Under Glass"]
-  n752["Esme Draws Herself"]
-  n753["The Spring in the Waste"]
-  n754["The Glass House Cracks"]
-  n755["Esme Teaches the Horizon"]
-  n756["The Waste Well Keeper"]
-  n724 --> n725
-  n725 --> n726
-  n726 --> n727
-  n727 --> n728
-  n728 --> n729
-  n729 --> n730
-  n730 --> n731
+  n732(["White Wells"])
+  n740(["Destination Erased"])
+  n744(["Destination Without Land"])
+  n733["The First Draw"]
+  n734["The Mark That Rose"]
+  n735["The Cup That Pours Back"]
+  n736["A Hair a Market Day"]
+  n737["The Cart That Rides Low"]
+  n738["Figs in Wet Moss"]
+  n739["Six Figs in the Cistern"]
+  n741["The Well With No Bottom"]
+  n742["A Name for a New Star"]
+  n743["The Mirage Drawn Once"]
+  n745["A Week on One Cord"]
+  n746["A Notch for Every Journey"]
+  n747["Shade for One Cup"]
+  n748["Grafts from the Storm"]
+  n749["The Well That Followed"]
+  n750["The First Fig"]
+  n751["A Book of Years It Was Not"]
+  n752["A Well in the Market"]
+  n753["A Fig for Every Family"]
+  n754["The Mirage Came Back"]
+  n755["The Thread Pulls Tight"]
+  n756["The Figs’ First Winter"]
+  n757["The Mirage of the Mirage"]
+  n758["The Old Woman Spring Speaks"]
+  n759["The Fig Under Glass"]
+  n760["Esme Draws Herself"]
+  n761["The Spring in the Waste"]
+  n762["The Glass House Cracks"]
+  n763["Esme Teaches the Horizon"]
+  n764["The Waste Well Keeper"]
   n732 --> n733
   n733 --> n734
   n734 --> n735
+  n735 --> n736
   n736 --> n737
   n737 --> n738
   n738 --> n739
-  n739 --> n740
   n740 --> n741
-  n731 --> n742
-  n735 --> n743
-  n741 --> n744
-  n742 --> n745
-  n743 --> n746
-  n744 --> n747
-  n745 --> n748
-  n746 --> n749
-  n747 --> n750
-  n748 --> n751
+  n741 --> n742
+  n742 --> n743
+  n744 --> n745
+  n745 --> n746
+  n746 --> n747
+  n747 --> n748
+  n748 --> n749
+  n739 --> n750
+  n743 --> n751
   n749 --> n752
   n750 --> n753
   n751 --> n754
   n752 --> n755
   n753 --> n756
+  n754 --> n757
+  n755 --> n758
+  n756 --> n759
+  n757 --> n760
+  n758 --> n761
+  n759 --> n762
+  n760 --> n763
+  n761 --> n764
 ```
 
 ### Veil Coast
 
 ```mermaid
 flowchart LR
-  n757(["The Drowned Register"])
-  n762(["The Third Knot"])
-  n765(["The Kept Light"])
-  n758["Six Turned Away"]
-  n759["Callers Expected Tomorrow"]
-  n760["The Small Warm Outline"]
-  n761["The Seventh Bunk"]
-  n763["The First Cry"]
-  n764["Small Enough for the Sling"]
-  n766["The Ladder Not Climbed"]
-  n767["Breathing the Right Way"]
-  n768["A Bunk Made Up"]
-  n769["After the Ninety Days"]
-  n770["Both Ways Through the Door"]
-  n771["The Woman in the Long Bunk"]
-  n772["A New Sling on the Hook"]
-  n773["The Open Door Closes"]
-  n774["A Bunk for Every Daughter"]
-  n775["The Baby Chooses"]
-  n776["The Door Keeper"]
-  n777["The Bunk Room Names"]
-  n778["The Girl on the Steps"]
-  n779["The Keeper’s First Crossing"]
-  n780["The Children Carve the Wave"]
-  n781["The Two Mothers Knot"]
-  n782["The Door in Winter"]
-  n757 --> n758
-  n758 --> n759
-  n759 --> n760
-  n760 --> n761
-  n762 --> n763
-  n763 --> n764
+  n765(["The Drowned Register"])
+  n770(["The Third Knot"])
+  n773(["The Kept Light"])
+  n766["Six Turned Away"]
+  n767["Callers Expected Tomorrow"]
+  n768["The Small Warm Outline"]
+  n769["The Seventh Bunk"]
+  n771["The First Cry"]
+  n772["Small Enough for the Sling"]
+  n774["The Ladder Not Climbed"]
+  n775["Breathing the Right Way"]
+  n776["A Bunk Made Up"]
+  n777["After the Ninety Days"]
+  n778["Both Ways Through the Door"]
+  n779["The Woman in the Long Bunk"]
+  n780["A New Sling on the Hook"]
+  n781["The Open Door Closes"]
+  n782["A Bunk for Every Daughter"]
+  n783["The Baby Chooses"]
+  n784["The Door Keeper"]
+  n785["The Bunk Room Names"]
+  n786["The Girl on the Steps"]
+  n787["The Keeper’s First Crossing"]
+  n788["The Children Carve the Wave"]
+  n789["The Two Mothers Knot"]
+  n790["The Door in Winter"]
   n765 --> n766
   n766 --> n767
-  n761 --> n768
-  n764 --> n769
-  n767 --> n770
-  n768 --> n771
-  n769 --> n772
-  n770 --> n773
-  n771 --> n774
-  n772 --> n775
-  n773 --> n776
-  n774 --> n777
+  n767 --> n768
+  n768 --> n769
+  n770 --> n771
+  n771 --> n772
+  n773 --> n774
+  n774 --> n775
+  n769 --> n776
+  n772 --> n777
   n775 --> n778
   n776 --> n779
   n777 --> n780
   n778 --> n781
   n779 --> n782
+  n780 --> n783
+  n781 --> n784
+  n782 --> n785
+  n783 --> n786
+  n784 --> n787
+  n785 --> n788
+  n786 --> n789
+  n787 --> n790
 ```
 
 ### Ember Gate
@@ -1685,50 +1701,50 @@ flowchart LR
 ```mermaid
 flowchart LR
   n219(["Maintenance Window for a Miracle"])
-  n784(["The Street That Must Burn Once"])
-  n785(["The Trapper’s Door"])
-  n790(["Lava Night"])
-  n783["The Furnace Inhaled Our Names"]
-  n786["The Basket Set Down"]
-  n787["The Blank Age Column"]
-  n788["The Old Woman’s Laugh"]
-  n789["One Year at a Time"]
-  n791["The Cane That Leafed"]
-  n792["Cards Between the Ash"]
-  n793["A Bubble in Every Bottle"]
-  n794["The First Dozen Warm"]
-  n795["The Tenth Bead Twice"]
-  n796["A Card for the Hundredth Year"]
-  n797["The Master’s Glass"]
-  n798["The Porter’s Own Birthday"]
-  n799["The Nephew’s First Bead"]
-  n800["A Card for the Next Porter"]
-  n801["The Grey Bead Examines Gorse"]
-  n802["The Porter Girl’s First Card"]
-  n803["Gorse’s Flaw"]
-  n804["The Gate Supper Guest"]
-  n805["The Nephew’s Own Flaw"]
-  n219 --> n783
-  n784 --> n783
-  n785 --> n786
-  n786 --> n787
-  n787 --> n788
-  n788 --> n789
-  n790 --> n791
-  n791 --> n792
-  n792 --> n793
+  n792(["The Street That Must Burn Once"])
+  n793(["The Trapper’s Door"])
+  n798(["Lava Night"])
+  n791["The Furnace Inhaled Our Names"]
+  n794["The Basket Set Down"]
+  n795["The Blank Age Column"]
+  n796["The Old Woman’s Laugh"]
+  n797["One Year at a Time"]
+  n799["The Cane That Leafed"]
+  n800["Cards Between the Ash"]
+  n801["A Bubble in Every Bottle"]
+  n802["The First Dozen Warm"]
+  n803["The Tenth Bead Twice"]
+  n804["A Card for the Hundredth Year"]
+  n805["The Master’s Glass"]
+  n806["The Porter’s Own Birthday"]
+  n807["The Nephew’s First Bead"]
+  n808["A Card for the Next Porter"]
+  n809["The Grey Bead Examines Gorse"]
+  n810["The Porter Girl’s First Card"]
+  n811["Gorse’s Flaw"]
+  n812["The Gate Supper Guest"]
+  n813["The Nephew’s Own Flaw"]
+  n219 --> n791
+  n792 --> n791
   n793 --> n794
   n794 --> n795
-  n789 --> n796
-  n795 --> n797
-  n796 --> n798
-  n797 --> n799
-  n798 --> n800
-  n799 --> n801
-  n800 --> n802
-  n801 --> n803
-  n802 --> n804
+  n795 --> n796
+  n796 --> n797
+  n798 --> n799
+  n799 --> n800
+  n800 --> n801
+  n801 --> n802
+  n802 --> n803
+  n797 --> n804
   n803 --> n805
+  n804 --> n806
+  n805 --> n807
+  n806 --> n808
+  n807 --> n809
+  n808 --> n810
+  n809 --> n811
+  n810 --> n812
+  n811 --> n813
 ```
 
 ### Salt Watch
@@ -1736,46 +1752,46 @@ flowchart LR
 ```mermaid
 flowchart LR
   n285(["The Bell That Forgot You"])
-  n807(["The Bitter Guard"])
-  n812(["The Twentieth Tower"])
-  n806["The Well Drank the Way Home"]
-  n808["Sweat in the Bushel"]
-  n809["Tax Paid in Tears"]
-  n810["The Wheel With One Stain"]
-  n811["An Appeal for Dinner"]
-  n813["The Vat That Stays Clear"]
-  n814["A Dinner for the Winner"]
-  n815["Brine Back to Its Intake"]
-  n816["Shares Sold to the Dead"]
-  n817["Five Appeals at Once"]
-  n818["The Widows’ Well"]
-  n819["The Captain’s Own Appeal"]
-  n820["The Well Under the Second Well"]
-  n821["The New Captain of the Watch"]
-  n822["The Diggers’ Descendants"]
-  n823["The Captain’s Appeal"]
-  n824["The Well Pays the Great-Grandson"]
-  n825["The Wall Wedding Child"]
-  n826["The Well Rope Frays"]
-  n285 --> n806
-  n807 --> n808
-  n808 --> n809
-  n809 --> n810
-  n810 --> n811
-  n812 --> n813
-  n813 --> n814
-  n814 --> n815
+  n815(["The Bitter Guard"])
+  n820(["The Twentieth Tower"])
+  n814["The Well Drank the Way Home"]
+  n816["Sweat in the Bushel"]
+  n817["Tax Paid in Tears"]
+  n818["The Wheel With One Stain"]
+  n819["An Appeal for Dinner"]
+  n821["The Vat That Stays Clear"]
+  n822["A Dinner for the Winner"]
+  n823["Brine Back to Its Intake"]
+  n824["Shares Sold to the Dead"]
+  n825["Five Appeals at Once"]
+  n826["The Widows’ Well"]
+  n827["The Captain’s Own Appeal"]
+  n828["The Well Under the Second Well"]
+  n829["The New Captain of the Watch"]
+  n830["The Diggers’ Descendants"]
+  n831["The Captain’s Appeal"]
+  n832["The Well Pays the Great-Grandson"]
+  n833["The Wall Wedding Child"]
+  n834["The Well Rope Frays"]
+  n285 --> n814
   n815 --> n816
-  n811 --> n817
-  n816 --> n818
-  n817 --> n819
-  n818 --> n820
-  n819 --> n821
-  n820 --> n822
-  n821 --> n823
-  n822 --> n824
-  n823 --> n825
+  n816 --> n817
+  n817 --> n818
+  n818 --> n819
+  n820 --> n821
+  n821 --> n822
+  n822 --> n823
+  n823 --> n824
+  n819 --> n825
   n824 --> n826
+  n825 --> n827
+  n826 --> n828
+  n827 --> n829
+  n828 --> n830
+  n829 --> n831
+  n830 --> n832
+  n831 --> n833
+  n832 --> n834
 ```
 
 ### Cinderward
@@ -1783,127 +1799,119 @@ flowchart LR
 ```mermaid
 flowchart LR
   n104(["The Hospice Grows a Heart"])
-  n827(["The King of Ash"])
-  n828(["The Cost That Learned to Vote"])
-  n830(["The Lung-Tax"])
-  n831(["The Kiln Knight"])
-  n841(["The Borrowed Pulse"])
-  n848(["The Sealed Chimney"])
-  n859(["The Great Spill"])
-  n864(["The Missing Rest"])
+  n835(["The King of Ash"])
+  n836(["The Cost That Learned to Vote"])
+  n838(["The Lung-Tax"])
+  n839(["The Kiln Knight"])
+  n849(["The Borrowed Pulse"])
+  n856(["The Sealed Chimney"])
+  n867(["The Great Spill"])
+  n872(["The Missing Rest"])
   n398["The Dead Vote No"]
-  n829["The Machine’s Widowed Minute"]
-  n784["The Street That Must Burn Once"]
-  n832["The Colour of a Kitchen"]
-  n833["The Mould of a Hand"]
-  n834["Pots That Do Not Ring"]
-  n835["A Splinter of Every Mould"]
-  n836["Birds on the Backs of Tiles"]
-  n837["Dust on the Oil"]
-  n838["Blue Glass First"]
-  n839["Ink That Dries Green"]
-  n840["Child Height"]
-  n842["The Hand They Signed With"]
-  n843["The Sigh Before the Dial"]
-  n844["Room Left in the Sleeve"]
-  n845["Legs That Learned the Slope"]
-  n846["Fifty Right Hands"]
-  n847["The Seventh Cup Boils"]
-  n849["A Door in the Sky"]
-  n850["Straight to a Whistle"]
-  n851["The Captain’s Complaints"]
-  n852["The Wrench That Rocks the Cradle"]
-  n853["A Tune on the Boiler"]
-  n854["Armour That Feels"]
-  n855["The Spouse in the Forge"]
-  n856["The Cart Driven by a Bell"]
-  n857["The Sister in the Glass Tools"]
-  n858["The Older Self Beyond"]
-  n860["A Door for a Lost Home"]
-  n861["A Cot Kept Empty"]
-  n862["A Pantry with an Address"]
-  n863["A Map with More Air"]
-  n865["The Seventh Spoon"]
-  n866["The Last Commission"]
-  n867["Stew for the Night Shift"]
-  n868["A Bird for the Next Roofer"]
-  n869["Warm Enough at Child Height"]
-  n870["A Name at the Seventh Place"]
-  n871["A Comb Left on the Boiler"]
-  n872["Nine Signatures for a Lullaby"]
-  n873["The Vent Kitchen"]
-  n874["The Bird on the Last Tile"]
-  n875["A Thermometer for Every Ward"]
-  n876["The Miner’s Other Names"]
-  n877["The Comb Goes Home"]
-  n878["Ten Signatures"]
-  n879["A Kitchen at Every Vent"]
-  n880["A Ridge of Birds"]
-  n881["The Room Below Freezing"]
-  n882["The Collapse Remembered"]
-  n883["The Drummed Tune at the Door"]
-  n884["The Eleventh Child"]
-  n885["The Vent Kitchens’ Cookbook"]
-  n886["The Birds Fly Home"]
-  n887["The Cold Room Explained"]
-  n888["The Foundry Says It"]
-  n889["The Tune Reaches the Foundry"]
-  n890["The Eleventh Child Hums"]
-  n891["The Vent Book Copied"]
-  n892["The Thirty-Second Bird"]
-  n893["The Glacier Spring Source"]
-  n894["The Twelve Names Carried"]
-  n895["The Signal Heard Wrong"]
-  n896["The Night Shift Words"]
+  n837["The Machine’s Widowed Minute"]
+  n792["The Street That Must Burn Once"]
+  n840["The Colour of a Kitchen"]
+  n841["The Mould of a Hand"]
+  n842["Pots That Do Not Ring"]
+  n843["A Splinter of Every Mould"]
+  n844["Birds on the Backs of Tiles"]
+  n845["Dust on the Oil"]
+  n846["Blue Glass First"]
+  n847["Ink That Dries Green"]
+  n848["Child Height"]
+  n850["The Hand They Signed With"]
+  n851["The Sigh Before the Dial"]
+  n852["Room Left in the Sleeve"]
+  n853["Legs That Learned the Slope"]
+  n854["Fifty Right Hands"]
+  n855["The Seventh Cup Boils"]
+  n857["A Door in the Sky"]
+  n858["Straight to a Whistle"]
+  n859["The Captain’s Complaints"]
+  n860["The Wrench That Rocks the Cradle"]
+  n861["A Tune on the Boiler"]
+  n862["Armour That Feels"]
+  n863["The Spouse in the Forge"]
+  n864["The Cart Driven by a Bell"]
+  n865["The Sister in the Glass Tools"]
+  n866["The Older Self Beyond"]
+  n868["A Door for a Lost Home"]
+  n869["A Cot Kept Empty"]
+  n870["A Pantry with an Address"]
+  n871["A Map with More Air"]
+  n873["The Seventh Spoon"]
+  n874["The Last Commission"]
+  n875["Stew for the Night Shift"]
+  n876["A Bird for the Next Roofer"]
+  n877["Warm Enough at Child Height"]
+  n878["A Name at the Seventh Place"]
+  n879["A Comb Left on the Boiler"]
+  n880["Nine Signatures for a Lullaby"]
+  n881["The Vent Kitchen"]
+  n882["The Bird on the Last Tile"]
+  n883["A Thermometer for Every Ward"]
+  n884["The Miner’s Other Names"]
+  n885["The Comb Goes Home"]
+  n886["Ten Signatures"]
+  n887["A Kitchen at Every Vent"]
+  n888["A Ridge of Birds"]
+  n889["The Room Below Freezing"]
+  n890["The Collapse Remembered"]
+  n891["The Drummed Tune at the Door"]
+  n892["The Eleventh Child"]
+  n893["The Vent Kitchens’ Cookbook"]
+  n894["The Birds Fly Home"]
+  n895["The Cold Room Explained"]
+  n896["The Foundry Says It"]
+  n897["The Tune Reaches the Foundry"]
+  n898["The Eleventh Child Hums"]
+  n899["The Vent Book Copied"]
+  n900["The Thirty-Second Bird"]
+  n901["The Glacier Spring Source"]
+  n902["The Twelve Names Carried"]
+  n903["The Signal Heard Wrong"]
+  n904["The Night Shift Words"]
   n104 --> n398
-  n827 --> n398
-  n828 --> n829
-  n830 --> n784
-  n831 --> n832
-  n832 --> n833
-  n833 --> n834
-  n834 --> n835
-  n835 --> n836
-  n827 --> n837
-  n837 --> n838
-  n838 --> n839
+  n835 --> n398
+  n836 --> n837
+  n838 --> n792
   n839 --> n840
+  n840 --> n841
   n841 --> n842
   n842 --> n843
   n843 --> n844
-  n844 --> n845
+  n835 --> n845
   n845 --> n846
   n846 --> n847
-  n848 --> n849
+  n847 --> n848
   n849 --> n850
   n850 --> n851
   n851 --> n852
   n852 --> n853
-  n830 --> n854
+  n853 --> n854
   n854 --> n855
-  n855 --> n856
   n856 --> n857
   n857 --> n858
+  n858 --> n859
   n859 --> n860
   n860 --> n861
-  n861 --> n862
-  n848 --> n863
+  n838 --> n862
+  n862 --> n863
+  n863 --> n864
   n864 --> n865
   n865 --> n866
-  n866 --> n867
-  n836 --> n868
-  n840 --> n869
-  n847 --> n870
-  n853 --> n871
-  n862 --> n872
-  n867 --> n873
-  n868 --> n874
-  n869 --> n875
-  n870 --> n876
-  n871 --> n877
-  n872 --> n878
-  n873 --> n879
-  n874 --> n880
+  n867 --> n868
+  n868 --> n869
+  n869 --> n870
+  n856 --> n871
+  n872 --> n873
+  n873 --> n874
+  n874 --> n875
+  n844 --> n876
+  n848 --> n877
+  n855 --> n878
+  n861 --> n879
+  n870 --> n880
   n875 --> n881
   n876 --> n882
   n877 --> n883
@@ -1920,68 +1928,76 @@ flowchart LR
   n888 --> n894
   n889 --> n895
   n890 --> n896
+  n891 --> n897
+  n892 --> n898
+  n893 --> n899
+  n894 --> n900
+  n895 --> n901
+  n896 --> n902
+  n897 --> n903
+  n898 --> n904
 ```
 
 ### Mirror-Salt Waste
 
 ```mermaid
 flowchart LR
-  n897(["The Reflection Play"])
-  n899(["Salt Does Not Lie"])
-  n904(["Sunniva’s Brother"])
-  n908(["The Witness Glass"])
-  n898["The Mirror That Gave Birth to Elsewhere"]
-  n900["The Reflection’s Oath"]
-  n901["One Fist, Three Confessions"]
-  n902["Margins for a Blind Sister"]
-  n903["A Recipe for Burning Silver"]
-  n905["What Lies Past the East Pane"]
-  n906["Four Reflections, One Groom"]
-  n907["A Shade Easier to Strip"]
-  n909["A Penny to Look"]
-  n910["A Rhythm Sold as a Dance"]
-  n911["The Lens That Was Cleaned"]
-  n912["The Recipe in the Margin"]
-  n913["A Pane with No Flaw"]
-  n914["The Wagoner Tapped Back"]
-  n915["The Clerk’s Brother"]
-  n916["The Apprentice’s First Pane"]
-  n917["The Wagoner’s Last Well"]
-  n918["The Brother Writes Back"]
-  n919["The First One Out"]
-  n920["The Dancers Learn the Lullaby"]
-  n921["The List Behind the Glass"]
-  n922["The Woman from Forty Years Ago"]
-  n923["The Gallery Dances Slow"]
-  n924["The Mirror Hall Letters"]
-  n925["The Woman from the Glass Works"]
-  n926["The Last Well Inn"]
-  n897 --> n898
-  n899 --> n900
-  n900 --> n901
-  n901 --> n902
-  n902 --> n903
-  n904 --> n905
+  n905(["The Reflection Play"])
+  n907(["Salt Does Not Lie"])
+  n912(["Sunniva’s Brother"])
+  n916(["The Witness Glass"])
+  n906["The Mirror That Gave Birth to Elsewhere"]
+  n908["The Reflection’s Oath"]
+  n909["One Fist, Three Confessions"]
+  n910["Margins for a Blind Sister"]
+  n911["A Recipe for Burning Silver"]
+  n913["What Lies Past the East Pane"]
+  n914["Four Reflections, One Groom"]
+  n915["A Shade Easier to Strip"]
+  n917["A Penny to Look"]
+  n918["A Rhythm Sold as a Dance"]
+  n919["The Lens That Was Cleaned"]
+  n920["The Recipe in the Margin"]
+  n921["A Pane with No Flaw"]
+  n922["The Wagoner Tapped Back"]
+  n923["The Clerk’s Brother"]
+  n924["The Apprentice’s First Pane"]
+  n925["The Wagoner’s Last Well"]
+  n926["The Brother Writes Back"]
+  n927["The First One Out"]
+  n928["The Dancers Learn the Lullaby"]
+  n929["The List Behind the Glass"]
+  n930["The Woman from Forty Years Ago"]
+  n931["The Gallery Dances Slow"]
+  n932["The Mirror Hall Letters"]
+  n933["The Woman from the Glass Works"]
+  n934["The Last Well Inn"]
   n905 --> n906
-  n906 --> n907
+  n907 --> n908
   n908 --> n909
   n909 --> n910
-  n908 --> n911
-  n903 --> n912
-  n907 --> n913
-  n910 --> n914
-  n912 --> n915
-  n913 --> n916
-  n914 --> n917
-  n915 --> n918
+  n910 --> n911
+  n912 --> n913
+  n913 --> n914
+  n914 --> n915
+  n916 --> n917
+  n917 --> n918
   n916 --> n919
-  n917 --> n920
-  n918 --> n921
-  n919 --> n922
+  n911 --> n920
+  n915 --> n921
+  n918 --> n922
   n920 --> n923
   n921 --> n924
   n922 --> n925
   n923 --> n926
+  n924 --> n927
+  n925 --> n928
+  n926 --> n929
+  n927 --> n930
+  n928 --> n931
+  n929 --> n932
+  n930 --> n933
+  n931 --> n934
 ```
 
 ### Anchor Field
@@ -1989,124 +2005,116 @@ flowchart LR
 ```mermaid
 flowchart LR
   n104(["The Hospice Grows a Heart"])
-  n928(["The Fleet in One Shadow"])
-  n929(["Down the Chains"])
-  n935(["Bryony’s Stair"])
-  n927["The Tide That Refused Harbor"]
-  n930["Six Places Laid"]
-  n931["New Tenants of the Fallow"]
-  n932["The Seventh Order"]
-  n933["A Sky Anchor in Public Hands"]
-  n934["Soup Bones in the Strongbox"]
-  n936["A Guest in the Office"]
-  n937["A Ring on the Wrong Finger"]
-  n938["Tomorrow’s Date"]
-  n939["People and Ballast"]
-  n940["Strongbox Soup for the Field"]
-  n941["A Ledger for the Crossing"]
-  n942["The Twelfth Box"]
-  n943["The Family Without a Line"]
-  n944["The Captain’s Letter Read"]
-  n945["The Mother Comes to Count"]
-  n946["The Divers Write Their Own"]
-  n947["The Mother Counts a Crossing"]
-  n948["The Letter Opened"]
-  n949["The Counters’ School"]
-  n104 --> n927
-  n928 --> n927
-  n929 --> n930
-  n930 --> n931
-  n931 --> n932
-  n932 --> n933
-  n933 --> n934
-  n935 --> n936
-  n936 --> n937
+  n936(["The Fleet in One Shadow"])
+  n937(["Down the Chains"])
+  n943(["Bryony’s Stair"])
+  n935["The Tide That Refused Harbor"]
+  n938["Six Places Laid"]
+  n939["New Tenants of the Fallow"]
+  n940["The Seventh Order"]
+  n941["A Sky Anchor in Public Hands"]
+  n942["Soup Bones in the Strongbox"]
+  n944["A Guest in the Office"]
+  n945["A Ring on the Wrong Finger"]
+  n946["Tomorrow’s Date"]
+  n947["People and Ballast"]
+  n948["Strongbox Soup for the Field"]
+  n949["A Ledger for the Crossing"]
+  n950["The Twelfth Box"]
+  n951["The Family Without a Line"]
+  n952["The Captain’s Letter Read"]
+  n953["The Mother Comes to Count"]
+  n954["The Divers Write Their Own"]
+  n955["The Mother Counts a Crossing"]
+  n956["The Letter Opened"]
+  n957["The Counters’ School"]
+  n104 --> n935
+  n936 --> n935
   n937 --> n938
   n938 --> n939
-  n934 --> n940
-  n939 --> n941
-  n940 --> n942
-  n941 --> n943
-  n942 --> n944
-  n943 --> n945
-  n944 --> n946
-  n945 --> n947
-  n946 --> n948
+  n939 --> n940
+  n940 --> n941
+  n941 --> n942
+  n943 --> n944
+  n944 --> n945
+  n945 --> n946
+  n946 --> n947
+  n942 --> n948
   n947 --> n949
+  n948 --> n950
+  n949 --> n951
+  n950 --> n952
+  n951 --> n953
+  n952 --> n954
+  n953 --> n955
+  n954 --> n956
+  n955 --> n957
 ```
 
 ### Veil Coast Frontier
 
 ```mermaid
 flowchart LR
-  n950(["Rime Lanterns"])
-  n928(["The Fleet in One Shadow"])
-  n958(["The Inland Tide"])
-  n951["Boots Worn Thin"]
-  n952["Shoal Depths Sung"]
-  n953["The Burner Below the Waterline"]
-  n954["Six Rungs Cut"]
-  n955["Twelve Last Coals"]
-  n956["Three Hulls as One"]
-  n957["Orders Under the Tongue"]
-  n959["Listening to the Shingle"]
-  n960["Baked on the Falling Tide"]
-  n961["Wax Warmed in a Coat"]
-  n962["Two Boats in the Seams"]
-  n963["One Side Fogged"]
-  n964["Two Extra Holes"]
-  n965["Six Seasons of Rain"]
-  n966["A Seam That Opens from Inside"]
-  n967["Three Blank Spaces"]
-  n968["Green Glass Checked After Dark"]
-  n969["Twelve Houses Lit"]
-  n970["A Voice Without Stitches"]
-  n971["The Old Coastline Fades"]
-  n972["A Sieve of Her Own"]
-  n973["The Thirteenth Coal"]
-  n974["The Name He Could Not Read"]
-  n975["The New Coastline"]
-  n976["The Glass That Rang Wrong"]
-  n977["The Hearth Goes Cold"]
-  n978["The Forty-First Name"]
-  n979["The New Dyke Holds"]
-  n980["The Girl Who Sorts by Sound"]
-  n981["Elsin Names an Heir"]
-  n982["The Sister Sails Out"]
-  n983["The Mirror Settles"]
-  n984["The Coast Hums"]
-  n985["The Hearth in a New House"]
-  n986["The Sister Stays"]
-  n987["The Coast Is Surveyed"]
-  n988["The Bell Girl Grows Up"]
-  n950 --> n951
-  n951 --> n952
-  n952 --> n953
-  n953 --> n954
-  n954 --> n955
-  n928 --> n956
-  n956 --> n957
+  n958(["Rime Lanterns"])
+  n936(["The Fleet in One Shadow"])
+  n966(["The Inland Tide"])
+  n959["Boots Worn Thin"]
+  n960["Shoal Depths Sung"]
+  n961["The Burner Below the Waterline"]
+  n962["Six Rungs Cut"]
+  n963["Twelve Last Coals"]
+  n964["Three Hulls as One"]
+  n965["Orders Under the Tongue"]
+  n967["Listening to the Shingle"]
+  n968["Baked on the Falling Tide"]
+  n969["Wax Warmed in a Coat"]
+  n970["Two Boats in the Seams"]
+  n971["One Side Fogged"]
+  n972["Two Extra Holes"]
+  n973["Six Seasons of Rain"]
+  n974["A Seam That Opens from Inside"]
+  n975["Three Blank Spaces"]
+  n976["Green Glass Checked After Dark"]
+  n977["Twelve Houses Lit"]
+  n978["A Voice Without Stitches"]
+  n979["The Old Coastline Fades"]
+  n980["A Sieve of Her Own"]
+  n981["The Thirteenth Coal"]
+  n982["The Name He Could Not Read"]
+  n983["The New Coastline"]
+  n984["The Glass That Rang Wrong"]
+  n985["The Hearth Goes Cold"]
+  n986["The Forty-First Name"]
+  n987["The New Dyke Holds"]
+  n988["The Girl Who Sorts by Sound"]
+  n989["Elsin Names an Heir"]
+  n990["The Sister Sails Out"]
+  n991["The Mirror Settles"]
+  n992["The Coast Hums"]
+  n993["The Hearth in a New House"]
+  n994["The Sister Stays"]
+  n995["The Coast Is Surveyed"]
+  n996["The Bell Girl Grows Up"]
   n958 --> n959
   n959 --> n960
   n960 --> n961
   n961 --> n962
   n962 --> n963
-  n950 --> n964
+  n936 --> n964
   n964 --> n965
-  n965 --> n966
   n966 --> n967
   n967 --> n968
-  n955 --> n969
-  n957 --> n970
-  n963 --> n971
-  n968 --> n972
-  n969 --> n973
-  n970 --> n974
-  n971 --> n975
-  n972 --> n976
-  n973 --> n977
-  n974 --> n978
-  n975 --> n979
+  n968 --> n969
+  n969 --> n970
+  n970 --> n971
+  n958 --> n972
+  n972 --> n973
+  n973 --> n974
+  n974 --> n975
+  n975 --> n976
+  n963 --> n977
+  n965 --> n978
+  n971 --> n979
   n976 --> n980
   n977 --> n981
   n978 --> n982
@@ -2116,212 +2124,212 @@ flowchart LR
   n982 --> n986
   n983 --> n987
   n984 --> n988
+  n985 --> n989
+  n986 --> n990
+  n987 --> n991
+  n988 --> n992
+  n989 --> n993
+  n990 --> n994
+  n991 --> n995
+  n992 --> n996
 ```
 
 ### Pale Measure
 
 ```mermaid
 flowchart LR
-  n989(["The Engine With an Off-Switch"])
-  n581(["The Heresy of a Gentle Horizon"])
+  n997(["The Engine With an Off-Switch"])
+  n585(["The Heresy of a Gentle Horizon"])
   n105(["When Noon Came Bleeding"])
   n114(["The Archive of Open Wounds"])
-  n993(["Mercy Has a Mouth"])
+  n1001(["Mercy Has a Mouth"])
   n396(["The Hunger That Asked to Be Taxed"])
   n103(["Seven Lamps for Six Streets"])
-  n995(["The Weigh House"])
-  n1000(["The Seed Test"])
+  n1003(["The Weigh House"])
+  n1008(["The Seed Test"])
   n100(["A Sun Small Enough"])
-  n990["Three Hands on One Lever"]
+  n998["Three Hands on One Lever"]
   n219["Maintenance Window for a Miracle"]
-  n991["The Person the Engine Must Outlive"]
-  n828["The Cost That Learned to Vote"]
-  n992["The Face That Noon Borrowed"]
-  n994["A Hunger Needs an Address"]
-  n996["Crumbs in a Baker’s Beard"]
-  n997["Ounces Cast in Pastry Moulds"]
-  n998["Cinnamon in the Judicial Tea"]
-  n999["An Hour Given Away"]
-  n1001["Three Days Uneaten"]
-  n1002["Crumbs in the Sleeves"]
-  n1003["Mice Under the Bench"]
-  n1004["The Smallest Mouse"]
-  n1005["A Sun the Size of a Plum"]
-  n1006["An Hour of Her Own"]
-  n1007["A Mouse for Every Scale"]
-  n1008["The Little Sun Goes Out"]
-  n1009["The Hour Goes to a Sentry"]
-  n1010["The Mouse That Found Gold"]
-  n1011["The Novice Who Kept a Flame"]
-  n1012["The Sentry Stands Down"]
-  n1013["The Treasurer’s Ledger"]
-  n1014["The Smokeless Flame Spreads"]
-  n1015["The Sentry Sleeps"]
-  n1016["The Code Is Broken"]
-  n1017["The Clean Flame in the City"]
-  n1018["The Sentry’s Last Watch"]
-  n1019["The Skimmed Coins Returned"]
-  n989 --> n990
-  n990 --> n219
-  n219 --> n991
-  n991 --> n828
-  n581 --> n992
-  n105 --> n992
-  n114 --> n992
-  n993 --> n994
-  n396 --> n994
-  n103 --> n994
-  n995 --> n996
-  n996 --> n997
+  n999["The Person the Engine Must Outlive"]
+  n836["The Cost That Learned to Vote"]
+  n1000["The Face That Noon Borrowed"]
+  n1002["A Hunger Needs an Address"]
+  n1004["Crumbs in a Baker’s Beard"]
+  n1005["Ounces Cast in Pastry Moulds"]
+  n1006["Cinnamon in the Judicial Tea"]
+  n1007["An Hour Given Away"]
+  n1009["Three Days Uneaten"]
+  n1010["Crumbs in the Sleeves"]
+  n1011["Mice Under the Bench"]
+  n1012["The Smallest Mouse"]
+  n1013["A Sun the Size of a Plum"]
+  n1014["An Hour of Her Own"]
+  n1015["A Mouse for Every Scale"]
+  n1016["The Little Sun Goes Out"]
+  n1017["The Hour Goes to a Sentry"]
+  n1018["The Mouse That Found Gold"]
+  n1019["The Novice Who Kept a Flame"]
+  n1020["The Sentry Stands Down"]
+  n1021["The Treasurer’s Ledger"]
+  n1022["The Smokeless Flame Spreads"]
+  n1023["The Sentry Sleeps"]
+  n1024["The Code Is Broken"]
+  n1025["The Clean Flame in the City"]
+  n1026["The Sentry’s Last Watch"]
+  n1027["The Skimmed Coins Returned"]
   n997 --> n998
-  n998 --> n999
-  n1000 --> n1001
+  n998 --> n219
+  n219 --> n999
+  n999 --> n836
+  n585 --> n1000
+  n105 --> n1000
+  n114 --> n1000
   n1001 --> n1002
-  n1002 --> n1003
+  n396 --> n1002
+  n103 --> n1002
   n1003 --> n1004
-  n100 --> n1005
-  n999 --> n1006
-  n1004 --> n1007
-  n1005 --> n1008
-  n1006 --> n1009
-  n1007 --> n1010
-  n1008 --> n1011
-  n1009 --> n1012
-  n1010 --> n1013
-  n1011 --> n1014
+  n1004 --> n1005
+  n1005 --> n1006
+  n1006 --> n1007
+  n1008 --> n1009
+  n1009 --> n1010
+  n1010 --> n1011
+  n1011 --> n1012
+  n100 --> n1013
+  n1007 --> n1014
   n1012 --> n1015
   n1013 --> n1016
   n1014 --> n1017
   n1015 --> n1018
   n1016 --> n1019
+  n1017 --> n1020
+  n1018 --> n1021
+  n1019 --> n1022
+  n1020 --> n1023
+  n1021 --> n1024
+  n1022 --> n1025
+  n1023 --> n1026
+  n1024 --> n1027
 ```
 
 ### White Meridian
 
 ```mermaid
 flowchart LR
-  n1020(["Beyond the Last Dial"])
-  n1025(["The Gnomon Without a Shadow"])
-  n1029(["Where It Hangs"])
-  n1021["Name Your First Tree"]
-  n1022["Signs That Point Home"]
-  n1023["The Cart Beyond the Horizon"]
-  n1024["Between Them and the Sky"]
-  n1026["A Keeper Still Waiting"]
-  n1027["The Owner Asleep on the Meridian"]
-  n1028["Three Towns, One Noon"]
-  n1030["A Hollow Big Enough for a Noon"]
-  n1031["Water That Tastes of Daylight"]
-  n1032["A Harness with No Caravan"]
-  n1033["Rest at the First Bend"]
-  n1034["A Clock That Agrees"]
-  n1035["The Tack Room of Lost Caravans"]
-  n1036["A Sail for the Exiles"]
-  n1037["A Midnight for Three Towns"]
-  n1038["The Harness Nobody Claimed"]
-  n1039["The Exiles Write Home"]
-  n1040["The Clock Carrier Retires"]
-  n1041["The Goat Girl Grows Up"]
-  n1042["The Shadow Place Visited"]
-  n1043["The Three Towns Keep Time"]
-  n1044["The Goat Girl’s First Caravan"]
-  n1045["The Exiles Return a Visit"]
-  n1046["The Apprentices’ Clock"]
-  n1047["The Goat Caravan Trades"]
-  n1020 --> n1021
-  n1021 --> n1022
-  n1022 --> n1023
-  n1023 --> n1024
-  n1025 --> n1026
-  n1026 --> n1027
-  n1027 --> n1028
+  n1028(["Beyond the Last Dial"])
+  n1033(["The Gnomon Without a Shadow"])
+  n1037(["Where It Hangs"])
+  n1029["Name Your First Tree"]
+  n1030["Signs That Point Home"]
+  n1031["The Cart Beyond the Horizon"]
+  n1032["Between Them and the Sky"]
+  n1034["A Keeper Still Waiting"]
+  n1035["The Owner Asleep on the Meridian"]
+  n1036["Three Towns, One Noon"]
+  n1038["A Hollow Big Enough for a Noon"]
+  n1039["Water That Tastes of Daylight"]
+  n1040["A Harness with No Caravan"]
+  n1041["Rest at the First Bend"]
+  n1042["A Clock That Agrees"]
+  n1043["The Tack Room of Lost Caravans"]
+  n1044["A Sail for the Exiles"]
+  n1045["A Midnight for Three Towns"]
+  n1046["The Harness Nobody Claimed"]
+  n1047["The Exiles Write Home"]
+  n1048["The Clock Carrier Retires"]
+  n1049["The Goat Girl Grows Up"]
+  n1050["The Shadow Place Visited"]
+  n1051["The Three Towns Keep Time"]
+  n1052["The Goat Girl’s First Caravan"]
+  n1053["The Exiles Return a Visit"]
+  n1054["The Apprentices’ Clock"]
+  n1055["The Goat Caravan Trades"]
+  n1028 --> n1029
   n1029 --> n1030
   n1030 --> n1031
   n1031 --> n1032
-  n1024 --> n1033
-  n1028 --> n1034
-  n1032 --> n1035
-  n1033 --> n1036
-  n1034 --> n1037
-  n1035 --> n1038
-  n1036 --> n1039
-  n1037 --> n1040
-  n1038 --> n1041
-  n1039 --> n1042
+  n1033 --> n1034
+  n1034 --> n1035
+  n1035 --> n1036
+  n1037 --> n1038
+  n1038 --> n1039
+  n1039 --> n1040
+  n1032 --> n1041
+  n1036 --> n1042
   n1040 --> n1043
   n1041 --> n1044
   n1042 --> n1045
   n1043 --> n1046
   n1044 --> n1047
+  n1045 --> n1048
+  n1046 --> n1049
+  n1047 --> n1050
+  n1048 --> n1051
+  n1049 --> n1052
+  n1050 --> n1053
+  n1051 --> n1054
+  n1052 --> n1055
 ```
 
 ### Smothered Kiln
 
 ```mermaid
 flowchart LR
-  n1048(["The Silent Watch"])
-  n1053(["The Listening Stone"])
-  n1057(["Empty Rooms"])
-  n1061(["The Last Word"])
-  n1049["Blankets Failed on Purpose"]
-  n1050["A Family in a Folded Blanket"]
-  n1051["The Quilt Over the Crack"]
-  n1052["Corrections Through the Boards"]
-  n1054["Parsley on the Hottest Graves"]
-  n1055["Wool That Smells of the Tenant"]
-  n1056["The Wrong Pairs"]
-  n1058["A Jar That Coughs"]
-  n1059["A Fingerprint Under the Paw"]
-  n1060["One Stone Each Time"]
-  n1062["Signed for Before the Thief"]
-  n1063["His Old Name"]
-  n1064["The Weakest Arch"]
-  n1065["Every Verse a Minute"]
-  n1066["Vows for Two Stokers"]
-  n1067["A Stone from Before the Pit"]
-  n1068["A Pair That Walked Up"]
-  n1069["The Refrain Alone"]
-  n1070["A Vow for the Corrector"]
-  n1071["The Pile at the Pit Mouth"]
-  n1072["The Pair Comes Back Down"]
-  n1073["The Cantor’s Apprentice"]
-  n1074["The Corrector’s Last Dawn"]
-  n1075["The Upside-Down Town Floods"]
-  n1076["The Porter Walks Up"]
-  n1077["The Apprentice Sings a Wedding"]
-  n1078["Keir Is Married Again"]
-  n1079["The Town Under the Water"]
-  n1080["Varkel Sees the Sky"]
-  n1081["The Apprentice Takes the Pit"]
-  n1082["Keir Corrects a Child"]
-  n1083["The Grain Jars Filled"]
-  n1084["Varkel Takes a Name for a Star"]
-  n1048 --> n1049
-  n1049 --> n1050
-  n1050 --> n1051
-  n1051 --> n1052
-  n1053 --> n1052
-  n1053 --> n1054
-  n1054 --> n1055
-  n1055 --> n1056
+  n1056(["The Silent Watch"])
+  n1061(["The Listening Stone"])
+  n1065(["Empty Rooms"])
+  n1069(["The Last Word"])
+  n1057["Blankets Failed on Purpose"]
+  n1058["A Family in a Folded Blanket"]
+  n1059["The Quilt Over the Crack"]
+  n1060["Corrections Through the Boards"]
+  n1062["Parsley on the Hottest Graves"]
+  n1063["Wool That Smells of the Tenant"]
+  n1064["The Wrong Pairs"]
+  n1066["A Jar That Coughs"]
+  n1067["A Fingerprint Under the Paw"]
+  n1068["One Stone Each Time"]
+  n1070["Signed for Before the Thief"]
+  n1071["His Old Name"]
+  n1072["The Weakest Arch"]
+  n1073["Every Verse a Minute"]
+  n1074["Vows for Two Stokers"]
+  n1075["A Stone from Before the Pit"]
+  n1076["A Pair That Walked Up"]
+  n1077["The Refrain Alone"]
+  n1078["A Vow for the Corrector"]
+  n1079["The Pile at the Pit Mouth"]
+  n1080["The Pair Comes Back Down"]
+  n1081["The Cantor’s Apprentice"]
+  n1082["The Corrector’s Last Dawn"]
+  n1083["The Upside-Down Town Floods"]
+  n1084["The Porter Walks Up"]
+  n1085["The Apprentice Sings a Wedding"]
+  n1086["Keir Is Married Again"]
+  n1087["The Town Under the Water"]
+  n1088["Varkel Sees the Sky"]
+  n1089["The Apprentice Takes the Pit"]
+  n1090["Keir Corrects a Child"]
+  n1091["The Grain Jars Filled"]
+  n1092["Varkel Takes a Name for a Star"]
+  n1056 --> n1057
   n1057 --> n1058
   n1058 --> n1059
   n1059 --> n1060
+  n1061 --> n1060
   n1061 --> n1062
   n1062 --> n1063
   n1063 --> n1064
-  n1064 --> n1065
-  n1052 --> n1066
-  n1060 --> n1067
-  n1056 --> n1068
-  n1065 --> n1069
-  n1066 --> n1070
-  n1067 --> n1071
-  n1068 --> n1072
-  n1069 --> n1073
-  n1070 --> n1074
-  n1071 --> n1075
-  n1072 --> n1076
+  n1065 --> n1066
+  n1066 --> n1067
+  n1067 --> n1068
+  n1069 --> n1070
+  n1070 --> n1071
+  n1071 --> n1072
+  n1072 --> n1073
+  n1060 --> n1074
+  n1068 --> n1075
+  n1064 --> n1076
   n1073 --> n1077
   n1074 --> n1078
   n1075 --> n1079
@@ -2330,4 +2338,12 @@ flowchart LR
   n1078 --> n1082
   n1079 --> n1083
   n1080 --> n1084
+  n1081 --> n1085
+  n1082 --> n1086
+  n1083 --> n1087
+  n1084 --> n1088
+  n1085 --> n1089
+  n1086 --> n1090
+  n1087 --> n1091
+  n1088 --> n1092
 ```
